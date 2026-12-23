@@ -1,0 +1,93 @@
+"""
+California Housing, End to End with Scikit-Learn
+
+Assembled from your step-by-step solutions.
+"""
+
+import numpy as np
+
+# Step 1 - load_housing
+import os
+import tempfile
+import urllib.request
+import tarfile
+import pandas as pd
+
+def load_housing():
+    path = tempfile.gettempdir()
+    housing_path = os.path.join(path, "housing.tgz")
+
+    url = "https://github.com/ageron/data/raw/main/housing.tgz"
+
+    if not os.path.exists(housing_path):
+        urllib.request.urlretrieve(url, housing_path)
+
+    with tarfile.open(housing_path, "r:gz") as tar:
+        with tar.extractfile("housing/housing.csv") as file:
+            housing = pd.read_csv(file)
+
+    return housing
+
+# Step 2 - income_categories (not yet solved)
+# TODO: implement
+
+# Step 3 - stratified_split (not yet solved)
+# TODO: implement
+
+# Step 4 - explore_correlations (not yet solved)
+# TODO: implement
+
+# Step 5 - add_ratio_features (not yet solved)
+# TODO: implement
+
+# Step 6 - split_features_labels (not yet solved)
+# TODO: implement
+
+# Step 7 - ClusterSimilarity (not yet solved)
+# TODO: implement
+
+# Step 8 - numeric_pipeline (not yet solved)
+# TODO: implement
+
+# Step 9 - categorical_pipeline (not yet solved)
+# TODO: implement
+
+# Step 10 - build_preprocessing (not yet solved)
+# TODO: implement
+
+# Step 11 - rmse (not yet solved)
+# TODO: implement
+
+# Step 12 - dummy_baseline_rmse (not yet solved)
+# TODO: implement
+
+# Step 13 - cross_val_rmse (not yet solved)
+# TODO: implement
+
+# Step 14 - linear_model (not yet solved)
+# TODO: implement
+
+# Step 15 - forest_model (not yet solved)
+# TODO: implement
+
+# Step 16 - random_search (not yet solved)
+# TODO: implement
+
+# Step 17 - test_rmse (not yet solved)
+# TODO: implement
+
+# Step 18 - bootstrap_rmse_ci (not yet solved)
+# TODO: implement
+
+# Step 19 - feature_importances (not yet solved)
+# TODO: implement
+
+# Step 20 - worst_errors (not yet solved)
+# TODO: implement
+
+# Step 21 - save_and_reload (not yet solved)
+# TODO: implement
+
+# Step 22 - predict_new (not yet solved)
+# TODO: implement
+
